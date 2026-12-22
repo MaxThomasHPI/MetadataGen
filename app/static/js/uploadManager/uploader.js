@@ -6,7 +6,9 @@ export async function uploadFile() {
     file = await file.text();
     file = JSON.parse(file);
 
-    file = file["attributes"];
+    if(Object.keys(file).includes("attributes")){
+            file = file["attributes"];
+    }
 
     await loadData(file);
 }
