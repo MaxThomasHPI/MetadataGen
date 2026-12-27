@@ -1,3 +1,9 @@
+"""
+A collection of fixed paths to folders and configuration files. It allows
+for simpler navigation and lookups.
+"""
+
+
 from pathlib import Path
 
 
