@@ -26,10 +26,22 @@ def load_framework_conf(framework: str, group: str) -> dict:
 
 
 def load_suggestion_engine_conf() -> dict:
+    """
+    Loads the configuration file for the suggestion engine.
+
+    :return: The configuration file for the suggestion engine.
+    :rtype: dict
+    """
     with open(SUGGESTION_ENGINE_CONF, 'r') as f:
         return load(f.read(), Loader=CLoader)
 
 
 def load_llm_config() -> dict:
+    """
+    Loads the configuration file for the large language model interaction.
+
+    :return: The configuration file for the LLM interaction.
+    :rtype: dict
+    """
     with open(LLM_CONF, 'r') as f:
         return load(f.read(), Loader=CLoader)
