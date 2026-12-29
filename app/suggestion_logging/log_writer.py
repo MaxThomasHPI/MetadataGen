@@ -10,8 +10,6 @@ def write_log(generated_metadata: dict) -> None:
     of the course. This way, the suggestions can be matched with the input for better tracking.
 
     :param generated_metadata: A JSON file with the generated metadata in the MOOChub format.
-    :return: None
-    :rtype: None
     """
     check_table()
 
